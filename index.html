@@ -8,6 +8,9 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'sha256-FBVVi4pwfNsN0jsTWgYZ51j1y/7Kg4LPnoM/yQRI7OI=' 'sha256-4J9fTee14i540i3KzlAH4uAqqmqaj8P8Y+wYJZ7jRLs='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; form-action 'none'; base-uri 'none'; object-src 'none'; upgrade-insecure-requests">
 <link rel="canonical" href="https://alcioconsulting.com/">
+<link rel="alternate" hreflang="es" href="https://alcioconsulting.com/">
+<link rel="alternate" hreflang="en" href="https://alcioconsulting.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://alcioconsulting.com/">
 <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
 <meta name="theme-color" content="#E15A29">
 <link rel="icon" type="image/png" href="/favicon.png">
@@ -81,6 +84,7 @@ details[open] .ic::before,details[open] .ic::after{background:#fff}
 .body{padding:0 0 26px;animation:up .45s cubic-bezier(.22,.9,.25,1) both}
 .body p{margin:0 0 14px;max-width:46ch}
 .body ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.body .more{display:inline-block;margin-top:14px;padding:6px 0;font-weight:600;color:var(--nv);text-underline-offset:5px}
 .body li{background:#FFF1E2;color:var(--gr);border-radius:999px;padding:6px 14px;font-size:14px}
 @media(max-width:860px){.svc{padding-top:200px}}
 .svc .pill{align-self:flex-start;margin-top:32px;animation:up .8s 1s both}
@@ -95,17 +99,17 @@ details[open] .ic::before,details[open] .ic::after{background:#fff}
     <details>
       <summary><h2>consultoría</h2><span class="ic" aria-hidden="true"></span></summary>
       <div class="body"><p>Planificación y gestión para que cada proyecto llegue a sus objetivos.</p>
-        <ul><li>Planificación estratégica</li><li>Marco lógico</li><li>Gestión de proyectos</li><li>Seguimiento y evaluación</li></ul></div>
+        <ul><li>Planificación estratégica</li><li>Marco lógico</li><li>Gestión de proyectos</li><li>Seguimiento y evaluación</li></ul><a class="more" href="/consultoria/">Más sobre consultoría <span aria-hidden="true">→</span></a></div>
     </details>
     <details>
       <summary><h2>negocios</h2><span class="ic" aria-hidden="true"></span></summary>
       <div class="body"><p>Modelos, marca y ofertas para crecer y competir.</p>
-        <ul><li>Planes de negocio</li><li>Comunicación y marca</li><li>Publicidad</li><li>Ofertas para licitaciones</li></ul></div>
+        <ul><li>Planes de negocio</li><li>Comunicación y marca</li><li>Publicidad</li><li>Ofertas para licitaciones</li></ul><a class="more" href="/negocios/">Más sobre negocios <span aria-hidden="true">→</span></a></div>
     </details>
     <details>
       <summary><h2>investigación</h2><span class="ic" aria-hidden="true"></span></summary>
       <div class="body"><p>Evidencia que sostiene cada recomendación.</p>
-        <ul><li>Estudios de mercado</li><li>Diagnósticos sectoriales</li><li>Encuestas</li><li>Evaluaciones</li></ul></div>
+        <ul><li>Estudios de mercado</li><li>Diagnósticos sectoriales</li><li>Encuestas</li><li>Evaluaciones</li></ul><a class="more" href="/investigacion/">Más sobre investigación <span aria-hidden="true">→</span></a></div>
     </details>
     <a class="pill" href="#contacto">Escríbenos <span aria-hidden="true">↓</span></a>
   </section>
@@ -156,7 +160,7 @@ input:focus,textarea:focus,select:focus{outline:0;border-color:var(--or);backgro
 footer{background:var(--pe);padding:0 clamp(24px,6vw,96px) 32px}
 footer .in{max-width:1180px;margin:0 auto;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid rgba(17,29,74,.25);padding-top:20px;font-size:14px;color:var(--nv)}
 </style>
-<footer><div class="in"><span>© 2026 ALCIO SRL · Vedado, La Habana</span><span>consultoría · negocios · investigación</span></div></footer>
+<footer><div class="in"><span>© 2026 ALCIO SRL · Vedado, La Habana</span><span><a href="/consultoria/">consultoría</a> · <a href="/negocios/">negocios</a> · <a href="/investigacion/">investigación</a> · <a href="/en/" hreflang="en" lang="en">English</a></span></div></footer>
 
 <script>
 {
